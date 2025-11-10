@@ -1,0 +1,129 @@
+/* === ESTILO GENERAL === */
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #ffffff;
+}
+
+/* CABECERA FIJA */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 40px;
+    font-style: italic;
+    margin: 0;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a i {
+    margin-right: 6px;
+}
+
+nav a.activo,
+nav a:hover {
+    color: #bb4e23;
+}
+
+/* === GRID PRINCIPAL === */
+.grid-nosotros {
+    margin-top: 160px;
+    display: grid;
+    grid-template-areas:
+        "texto imagen"
+        "galeria imagen"
+        "footer footer";
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 20px 60px;
+}
+
+/* === TEXTO === */
+.texto {
+    grid-area: texto;
+}
+
+.texto h2 {
+    font-size: 24px;
+    color: #bb4e23;
+    border-bottom: 1px solid #bb4e23;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.texto p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* === IMAGEN LATERAL === */
+.imagen-lateral {
+    grid-area: imagen;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.imagen-lateral img {
+    width: 100%;
+    border-radius: 6px;
+    border: 2px solid #e2c8a2;
+}
+
+/* === GALERÍA 3 IMÁGENES === */
+.galeria {
+    grid-area: galeria;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.galeria img {
+    width: 32%;
+    border-radius: 6px;
+    border: 2px solid #e2c8a2;
+}
+
+/* === FOOTER === */
+.footer {
+    grid-area: footer;
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #ccc;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.redes i {
+    margin: 0 10px;
+    font-size: 22px;
+    color: black;
+    transition: transform 0.3s;
+}
+
+.redes i:hover {
+    color: #bb4e23;
+    transform: scale(1.2);
+}

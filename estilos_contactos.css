@@ -1,0 +1,155 @@
+/* === ESTILO GENERAL === */
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(to bottom, #fff5ea, #f2d6b3);
+}
+
+/* CABECERA FIJA */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 40px;
+    font-style: italic;
+    margin: 0;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a i {
+    margin-right: 6px;
+}
+
+nav a.activo,
+nav a:hover {
+    color: #bb4e23;
+}
+
+/* === GRID PRINCIPAL === */
+
+.grid-contacto {
+    margin-top: 160px;
+    display: grid;
+    grid-template-areas:
+        "info formulario"
+        "mapa mapa"
+        "redes redes";
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 20px 60px;
+}
+
+/* === SECCIÓN INFORMACIÓN === */
+
+.info {
+    grid-area: info;
+}
+
+.info h2, .info h3 {
+    color: #a94442;
+    margin-bottom: 10px;
+}
+
+.caja {
+    border: 1px solid #a94442;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #fffdfb;
+}
+
+.imagen-info {
+    width: 180px;
+    border: 1px solid #a94442;
+    margin-top: 10px;
+}
+
+/* === FORMULARIO === */
+
+.formulario {
+    grid-area: formulario;
+}
+
+.formulario h2 {
+    color: #a94442;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #a94442;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #a94442;
+    margin-top: 5px;
+    background: #fffdfb;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    margin-top: 20px;
+    background: #6d6d6d;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #000;
+}
+
+/* === MAPA === */
+
+.mapa {
+    grid-area: mapa;
+    border: 2px solid #e8c59b;
+    padding: 10px;
+    background: #fffdfb;
+}
+
+/* === REDES SOCIALES === */
+
+.redes {
+    grid-area: redes;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.redes a {
+    margin: 0 10px;
+    font-size: 25px;
+    color: black;
+}
+
+.redes a:hover {
+    color: #a94442;
+    transform: scale(1.2);
+}

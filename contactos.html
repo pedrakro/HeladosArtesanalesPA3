@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Andino - Contactos</title>
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Estilos exclusivos -->
+    <link rel="stylesheet" href="estilos_contactos.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+</head>
+<body>
+
+    <!-- CABECERA FIJA -->
+    <header>
+        <h1>Sabor Andino</h1>
+        <nav>
+            <a href="index.html"><i class="fa-solid fa-house"></i> INICIO</a>
+            <a href="blog.html"><i class="fa-solid fa-pen"></i> BLOG</a>
+            <a href="galeria.html"><i class="fa-solid fa-image"></i> GALERIA</a>
+            <a href="videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a>
+            <a href="nosotros.html"><i class="fa-solid fa-users"></i> NOSOTROS</a>
+            <a href="contactos.html" class="activo"><i class="fa-solid fa-envelope"></i> CONTACTOS</a>
+        </nav>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main class="grid-contacto">
+
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <section class="info">
+            <h2>Información de Contacto</h2>
+
+            <div class="caja">
+                <p><strong>Dirección:</strong><br>
+                Jr. Carabaya 552 - Lima Perú<br>
+                Jr. Camaná 758 - Lima Perú</p>
+
+                <p><strong>Teléfonos:</strong><br>
+                997 577 470 | 980 978 484 | (01) 5335242</p>
+
+                <p><strong>Email:</strong><br>
+                info@saborandino.com</p>
+            </div>
+
+            <h3>Horario de Atención Presencial</h3>
+
+            <div class="caja">
+                <p><strong>Área de Ventas:</strong><br>
+                De Lunes a Viernes de 8am a 6pm</p>
+            </div>
+
+            <img src="img/producto terminado.jpg" class="imagen-info" alt="Helado artesanal">
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="formulario">
+            <h2>Déjanos tu comentario</h2>
+
+            <form>
+                <label>Nombre y Apellido</label>
+                <input type="text" required>
+
+                <label>Celular*</label>
+                <input type="text" placeholder="999 999 999" required>
+
+                <label>Correo electrónico*</label>
+                <input type="email" placeholder="nombre@dominio.com" required>
+
+                <label>RUC (Opcional)</label>
+                <input type="text">
+
+                <label>Mensaje</label>
+                <textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+                <button type="submit">ENVIAR</button>
+            </form>
+        </section>
+
+        <!-- MAPA -->
+        <section class="mapa">
+            <iframe 
+                src="https://maps.app.goo.gl/djYus64jLpFVYte99"
+                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+
+        <!-- REDES SOCIALES -->
+        <section class="redes">
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </section>
+
+    </main>
+
+</body>
+</html>
